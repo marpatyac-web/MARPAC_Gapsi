@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Gapsi FullStack Exam API",
+    "description": "Colección de pruebas para la API del examen FullStack de Gapsi (desarrollado por Martha Alvarez)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "e44c5c6b-0000-1111-aaaa-22223333abcd"
+  },
+  "item": [
+    {
+      "name": "GET Welcome",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/welcome",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["api", "welcome"]
+        }
+      }
+    },
+    {
+      "name": "GET Version",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/version",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["api", "version"]
+        }
+      }
+    },
+    {
+      "name": "GET Providers (paginated)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/providers?page=1&limit=10",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["api", "providers"],
+          "query": [
+            { "key": "page", "value": "1" },
+            { "key": "limit", "value": "10" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST New Provider",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Proveedor Test\",\n  \"razonSocial\": \"Proveedor Test S.A.\",\n  \"direccion\": \"Avenida Central 456\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:4000/api/providers",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["api", "providers"]
+        }
+      }
+    },
+    {
+      "name": "DELETE Provider by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/api/providers/:id",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "4000",
+          "path": ["api", "providers", ":id"],
+          "variable": [
+            {
+              "key": "id",
+              "value": "<REEMPLAZAR_CON_ID>"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

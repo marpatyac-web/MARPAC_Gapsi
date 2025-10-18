@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "id": "435c650f-8057-4b8c-93d5-2e7c0d06cb89",
+      "name": "Julio H D",
+      "razonSocial": "JHD",
+      "direccion": "Direc # 43, Col. Centro",
+      "createdAt": "2025-10-17T22:35:24.962Z"
+    },
+    {
+      "id": "81e9b61f-af7e-4f37-8194-f915dcd89112",
+      "name": "Juan",
+      "razonSocial": "JRM",
+      "direccion": "Direc # 23",
+      "createdAt": "2025-10-17T22:34:59.294Z"
+    }
+  ]
+}

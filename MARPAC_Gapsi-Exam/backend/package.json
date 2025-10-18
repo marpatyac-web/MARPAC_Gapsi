@@ -1,0 +1,16 @@
+{
+  "name": "gapsi-backend",
+  "version": "0.0.1",
+  "description": "Backend for Gapsi exam - Koa + Repository pattern",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "koa": "^2.14.2",
+    "koa-router": "^10.1.1",
+    "koa-bodyparser": "^4.3.0",
+    "fs-extra": "^11.1.1",
+    "uuid": "^9.0.0"
+  }
+}
